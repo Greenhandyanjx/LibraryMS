@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>library</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <widget class="QWidget" name="page_welcome">
+       <layout class="QVBoxLayout" name="verticalLayout_welcome">
+        <item>
+         <widget class="QLabel" name="label_welcome">
+          <property name="text">
+           <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:36pt; font-weight:600; color:#0066cc;&quot;&gt;欢迎使用&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot; font-size:24pt;&quot;&gt;图书馆管理系统(23331156 颜佳熙）&lt;/span&gt;&lt;/p&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:14pt; color:#666666;&quot;&gt;请从左侧选择功能模块开始操作&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu_文件">
+    <property name="title">
+     <string>文件(&amp;F)</string>
+    </property>
+    <addaction name="action退出"/>
+   </widget>
+   <widget class="QMenu" name="menu_读者管理">
+    <property name="title">
+     <string>读者管理(&amp;R)</string>
+    </property>
+    <addaction name="action读者信息管理"/>
+    <addaction name="action读者类别管理"/>
+   </widget>
+   <widget class="QMenu" name="menu_图书管理">
+    <property name="title">
+     <string>图书管理(&amp;B)</string>
+    </property>
+    <addaction name="action图书基本信息"/>
+    <addaction name="action馆藏信息"/>
+    <addaction name="action出版社信息"/>
+   </widget>
+   <widget class="QMenu" name="menu_借阅管理">
+    <property name="title">
+     <string>借阅管理(&amp;L)</string>
+    </property>
+    <addaction name="action图书借阅"/>
+    <addaction name="action图书归还"/>
+   </widget>
+   <widget class="QMenu" name="menu_罚款管理">
+    <property name="title">
+     <string>罚款管理(&amp;F)</string>
+    </property>
+    <addaction name="action罚款缴费"/>
+   </widget>
+   <widget class="QMenu" name="menu_帮助">
+    <property name="title">
+     <string>帮助(&amp;H)</string>
+    </property>
+    <addaction name="action关于系统"/>
+   </widget>
+   <addaction name="menu_文件"/>
+   <addaction name="menu_读者管理"/>
+   <addaction name="menu_图书管理"/>
+   <addaction name="menu_借阅管理"/>
+   <addaction name="menu_罚款管理"/>
+   <addaction name="menu_帮助"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>功能导航</string>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Orientation::Vertical</enum>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>LeftToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="action读者信息管理"/>
+   <addaction name="action图书基本信息"/>
+   <addaction name="action馆藏信息"/>
+   <addaction name="separator"/>
+   <addaction name="action图书借阅"/>
+   <addaction name="action图书归还"/>
+   <addaction name="separator"/>
+   <addaction name="action罚款缴费"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="action退出">
+   <property name="text">
+    <string>退出系统</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Q</string>
+   </property>
+  </action>
+  <action name="action读者信息管理">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icons/reader.png</normaloff>:/icons/reader.png</iconset>
+   </property>
+   <property name="text">
+    <string>读者信息管理</string>
+   </property>
+  </action>
+  <action name="action图书基本信息">
+   <property name="text">
+    <string>图书基本信息</string>
+   </property>
+  </action>
+  <action name="action馆藏信息">
+   <property name="text">
+    <string>馆藏信息管理</string>
+   </property>
+  </action>
+  <action name="action图书借阅">
+   <property name="text">
+    <string>图书借阅</string>
+   </property>
+  </action>
+  <action name="action图书归还">
+   <property name="text">
+    <string>图书归还</string>
+   </property>
+  </action>
+  <action name="action罚款缴费">
+   <property name="text">
+    <string>罚款缴费</string>
+   </property>
+  </action>
+  <action name="action关于系统">
+   <property name="text">
+    <string>关于系统</string>
+   </property>
+  </action>
+  <action name="action读者类别管理">
+   <property name="text">
+    <string>读者类别管理</string>
+   </property>
+  </action>
+  <action name="action出版社信息">
+   <property name="text">
+    <string>出版社信息</string>
+   </property>
+  </action>
+  <action name="action罚款查询">
+   <property name="text">
+    <string>罚款查询</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

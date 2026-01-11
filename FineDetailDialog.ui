@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FineDetailDialog</class>
+ <widget class="QDialog" name="FineDetailDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>罚款明细</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="lbl_readerInfo"><property name="text"><string>读者：</string></property></widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_borrowInfo"><property name="text"><string>借阅信息：</string></property></widget>
+   </item>
+   <item>
+    <widget class="QTableView" name="tableView_fineDetails"/>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <spacer name="horizontalSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_close"><property name="text"><string>关闭</string></property></widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

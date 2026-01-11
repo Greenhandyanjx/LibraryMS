@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FineManageWidget</class>
+ <widget class="QWidget" name="FineManageWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>480</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>罚款管理</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="searchLayout">
+     <item>
+      <widget class="QLineEdit" name="le_readerId_search"><property name="placeholderText"><string>读者证号</string></property></widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_searchFine"><property name="text"><string>查询</string></property></widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_payAll"><property name="text"><string>全部缴清</string></property></widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableView" name="tableView_fines"/>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bottomLayout">
+     <item>
+      <widget class="QPushButton" name="btn_payFine"><property name="text"><string>缴纳选中罚款</string></property></widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_totalFine"><property name="text"><string>总罚款: 0.00</string></property></widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="lbl_paidStatus"><property name="text"><string>缴纳状态</string></property></widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
